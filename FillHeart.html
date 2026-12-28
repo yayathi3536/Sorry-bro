@@ -8,28 +8,29 @@
   <link rel="stylesheet" href="StyleCSS/style2.css">
 </head>
 <body>
-  <div class="page-heading">Fill the heart to continue</div>
-  <div class="container">
-    <div class="card">
-      <div class="grid" id="heartGrid">
-        <!-- Row 1 -->
-        <div class="box cross" disabled="true">💗</div>
-        <div class="box cross" disabled="true">✗</div>
-        <div class="box filled" disabled="true">✗</div>
-        <!-- Row 2 -->
-        <div class="box cross" disabled="true">✗</div>
-        <div class="box" data-center="true"></div>
-        <div class="box cross" disabled="true">✗</div>
-        <!-- Row 3 -->
-        <div class="box filled" disabled="true">✗</div>
-        <div class="box cross" disabled="true">✗</div>
-        <div class="box cross" disabled="true">💗</div>
-      </div>
-      <div class="popup" id="popupMessage">💗 You won my heart 💗</div>
+  <main>
+    <h1 class="page-heading">Fill the heart to continue</h1>
+    <div class="container">
+      <section class="card" aria-label="Heart puzzle">
+        <div class="grid" id="heartGrid" aria-label="Complete the heart">
+          <div class="box cross" aria-hidden="true">💗</div>
+          <div class="box cross" aria-hidden="true">✗</div>
+          <div class="box filled" aria-hidden="true">✗</div>
+          <div class="box cross" aria-hidden="true">✗</div>
+          <button class="box" type="button" data-center="true" aria-label="Fill the missing heart"></button>
+          <div class="box cross" aria-hidden="true">✗</div>
+          <div class="box filled" aria-hidden="true">✗</div>
+          <div class="box cross" aria-hidden="true">✗</div>
+          <div class="box cross" aria-hidden="true">💗</div>
+        </div>
+        <p class="popup" id="popupMessage" role="status" aria-live="polite">💗 You won my heart 💗</p>
+      </section>
+      <nav aria-label="Page navigation">
+        <button class="nav-btn back" id="backBtn" type="button">&larr; Back</button>
+        <button class="nav-btn next" id="nextBtn" type="button">Next &rarr;</button>
+      </nav>
     </div>
-    <button class="nav-btn back" id="backBtn">&larr; Back</button>
-    <button class="nav-btn next" id="nextBtn">Next &rarr;</button>
-  </div>
+  </main>
   <script src="JavaScript/script2.js" defer></script>
 </body>
 </html>
