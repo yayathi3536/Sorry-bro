@@ -35,5 +35,5 @@ const images = [
     });
 
     document.getElementById("btnNext").addEventListener("click", () => {
-      navigateWithFade("AngryZone.html");
+      navigateWithFade("NoExcuses.html");
     });
