@@ -215,3 +215,19 @@
       .iam-badge { top:-37px; font-size:28px;}
       .brand-top .title {font-size:4.6rem;}
     }
+
+@media (max-width: 480px) {
+  .page { padding: 28px 16px 64px; }
+  .brand-top { top: 16px; padding: 0 12px; }
+  .brand-top .pre { font-size: clamp(1rem, 4vw, 1.25rem); letter-spacing: .16em; }
+  .brand-top .title { font-size: clamp(2rem, 8vw, 2.8rem); }
+  .col { margin-top: 132px; gap: 18px; }
+  .iam-wrap { height: 4.5em; }
+  .iam { font-size: clamp(2.5rem, 11vw, 3.5rem); }
+  .iam-badge { font-size: clamp(12px, 3.5vw, 16px); padding: 5px 10px; }
+  .hero-large { font-size: clamp(3.1rem, 15vw, 4.4rem); margin-top: -0.8rem; }
+  .subtext { font-size: clamp(1rem, 4.2vw, 1.2rem); line-height: 1.55; }
+  .illustration { width: 92%; margin-top: 28px; }
+  .cta-wrap { margin-top: 24px; }
+  .cta { padding: .95rem 2rem; }
+}
