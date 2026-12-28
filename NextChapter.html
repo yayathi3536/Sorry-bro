@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff2f6">
+  <title>Wait… It's Not Over Yet!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;padding:32px 18px 100px;background:radial-gradient(circle at top,#fff 0,#fff0f5 68%,#f8dce7 100%);font-family:Montserrat,sans-serif;color:#45323b;display:grid;place-items:center}
+    main{width:min(820px,100%);padding:clamp(30px,7vw,70px) clamp(22px,6vw,58px);background:linear-gradient(180deg,#fffdfa 0%,#fff7f7 100%);border:2px solid #f1dede;border-radius:38px;box-shadow:0 24px 80px #c1adad20;text-align:center}
+    .eyebrow{margin:0 0 18px;color:#d58aa9;font-size:.76rem;font-weight:900;letter-spacing:.2em}
+    h1{margin:0;color:#e58fb4;font:italic 500 clamp(2.5rem,8vw,5rem)/1.08 'Playfair Display',serif}
+    .lead{max-width:570px;margin:20px auto 34px;color:#66515b;font-size:clamp(1rem,2.5vw,1.15rem);line-height:1.8}
+    .chapter-links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+    .chapter-links a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:15px 22px;border:1px solid #e9bfd0;border-radius:999px;background:#fff0f6;color:#8e4d68;text-decoration:none;font-weight:800;font-size:.92rem;transition:transform .2s,background .2s,box-shadow .2s}
+    .chapter-links a:hover{transform:translateY(-3px);background:#ffe5ef;box-shadow:0 10px 26px #c58ca51c}
+    a:focus-visible,button:focus-visible{outline:3px solid #a64e76;outline-offset:4px}
+    .back{position:fixed;left:18px;bottom:18px;border:0;border-radius:999px;padding:13px 21px;background:#f0d7e1;color:#543744;font:700 .9rem Montserrat,sans-serif;cursor:pointer}
+    @media(max-width:520px){main{border-radius:28px}.chapter-links{flex-direction:column}.chapter-links a{width:100%}.back{left:50%;transform:translateX(-50%);bottom:12px}}
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">THE NEXT LITTLE CHAPTER ✧</p>
+    <h1>Wait… it's not over yet!</h1>
+    <p class="lead">Now let's talk about you — your dramatic moments, your iconic reactions, and all the little things that make you, you. 💗</p>
+    <nav class="chapter-links" aria-label="Choose the next chapter">
+      <a href="ComplaintDepartment.html">📋 The Complaint Department <span aria-hidden="true">↗</span></a>
+      <a href="ExhibitA.html">🕵️ Exhibit A: The Attitude Files <span aria-hidden="true">↗</span></a>
+    </nav>
+  </main>
+  <button class="back" type="button" onclick="location.href='ThankYouCard.html'">← Back to Thank You</button>
+</body>
+</html>
