@@ -156,3 +156,63 @@ body {
         left: -45px;
       }
     }
+
+    @media (max-width: 600px) {
+      .overflow-group {
+        width: 94vw;
+        margin-top: 64px;
+      }
+      .letter-card {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 2rem 1.1rem;
+        border-radius: 1.5rem;
+        font-size: 1rem;
+      }
+      h1 {
+        font-size: clamp(1.15rem, 5vw, 1.7rem);
+        letter-spacing: 0.12em;
+      }
+      h2 {
+        font-size: clamp(1.8rem, 8vw, 2.6rem);
+        letter-spacing: 0.06em;
+        margin-top: 1.2rem;
+      }
+      h3 {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+        margin-top: 1.4rem;
+      }
+      .letter-text {
+        font-size: clamp(1rem, 4.2vw, 1.25rem);
+        line-height: 1.55;
+        margin: 1.6rem 0;
+      }
+      h4 {
+        font-size: clamp(1.25rem, 5vw, 1.7rem);
+        margin-bottom: 1.5rem;
+      }
+      .button-row {
+        box-sizing: border-box;
+        width: 94vw;
+        gap: 12px;
+        margin-top: 1.5rem;
+        padding: 0;
+      }
+      .button {
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 0.85rem 0.5rem;
+        font-size: clamp(0.95rem, 4vw, 1.2rem);
+      }
+      .top-img {
+        width: 88px;
+        right: -12px;
+        top: -42px;
+      }
+      .stamp-svg {
+        width: 100px;
+        height: 100px;
+        left: -12px;
+        bottom: -45px;
+      }
+    }
