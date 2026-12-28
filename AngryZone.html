@@ -47,6 +47,18 @@
     @media(max-width:760px){.hero{grid-template-columns:1fr;gap:24px}.hero-art{max-width:560px;width:100%;margin:0 auto}.meme-grid{grid-template-columns:1fr}.meme{display:grid;grid-template-columns:62px 1fr;column-gap:14px;align-items:start}.meme-top{grid-row:1/3;grid-column:1;margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}.meme h3,.meme p{grid-column:2}.meme h3{margin-top:3px}.section-head{align-items:start;flex-direction:column;gap:5px}}
     @media(max-width:480px){body{padding:16px 12px 92px}.topline{font-size:.61rem}.hero{padding:25px 19px;border-radius:25px}.hero-art img{border-radius:18px}.art-sticker{right:-5px;top:-10px;font-size:.6rem}.intro{line-height:1.75}.section-head{margin-top:28px}.meme{padding:17px 14px;grid-template-columns:54px 1fr}.meme-emoji{font-size:2.1rem}nav{inset-inline:10px}button{padding:12px 16px;font-size:.82rem}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+    .meme{padding:0;overflow:hidden;display:flex;flex-direction:column}
+    .meme-photo{position:relative;overflow:hidden;background:#f3e3e9;aspect-ratio:4/3}
+    .meme-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+    .meme:hover .meme-photo img{transform:scale(1.045)}
+    .meme-stamp{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);padding:8px 11px;border:1px solid #ffffffa8;border-radius:9px;background:#30232ddd;color:#fff;font-size:.65rem;font-weight:900;letter-spacing:.09em;box-shadow:0 4px 14px #0002}
+    .meme-copy{padding:18px 19px 17px}
+    .meme-copy h3{margin:9px 0 8px;color:#a44768;font-size:1rem;font-weight:900;line-height:1.35}
+    .meme-copy p{margin:0;color:#705d67;font-size:.9rem;line-height:1.7}
+    .credit{display:block;margin-top:13px;color:#9a8290;font-size:.68rem;line-height:1.5}
+    .credit a{color:#96516c;text-decoration:underline;text-underline-offset:2px}
+    @media(max-width:760px){.meme-grid{grid-template-columns:1fr}.meme{display:flex}.meme-photo{aspect-ratio:16/9}.meme-copy{padding:16px 17px 17px}}
+    @media(max-width:480px){.meme{padding:0}.meme-photo{aspect-ratio:4/3}.meme-copy{padding:15px 14px 16px}}
   </style>
 </head>
 <body>
@@ -69,28 +81,43 @@
       <h2>Today's extremely serious headlines</h2>
       <p>100% unofficial • 0% scientific</p>
     </div>
-    <section class="meme-grid" aria-label="Playful angry zone memes">
+    <section class="meme-grid" aria-label="Funny cat memes">
       <article class="meme">
-        <div class="meme-top"><span class="meme-no">MEME 01</span><span class="meme-emoji" aria-hidden="true">😾📢</span></div>
-        <h3>BREAKING: The eyebrow has spoken.</h3>
-        <p>One look delivered. The entire room has received the message. No further statement is expected.</p>
+        <div class="meme-photo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/22/Lolwut_cat.jpg" alt="A surprised cat meme with the words LOL WUT" loading="lazy">
+          <span class="meme-stamp">THE EYEBROW HAS SPOKEN</span>
+        </div>
+        <div class="meme-copy">
+          <span class="meme-no">MEME 01 · THE REACTION</span>
+          <h3>When the explanation makes absolutely no sense.</h3>
+          <p>That one look says more than a 47-message paragraph ever could.</p>
+          <small class="credit">Image: Slava · <a href="https://commons.wikimedia.org/wiki/File:Lolwut_cat.jpg" target="_blank" rel="noopener">CC BY 2.0</a></small>
+        </div>
       </article>
       <article class="meme">
-        <div class="meme-top"><span class="meme-no">MEME 02</span><span class="meme-emoji" aria-hidden="true">🧍‍♂️💐</span></div>
-        <h3>Ragebaiter enters the chat.</h3>
-        <p>Bringing flowers, snacks, a listening ear, and a freshly updated communication strategy.</p>
+        <div class="meme-photo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Cat_funny_gif.gif" alt="Animated cat making funny facial expressions" loading="lazy">
+          <span class="meme-stamp">MOOD: UNCHANGED</span>
+        </div>
+        <div class="meme-copy">
+          <span class="meme-no">MEME 02 · THE MOOD</span>
+          <h3>“I'm listening.” Also me, processing the side-eye.</h3>
+          <p>Current status: respectfully waiting for the verdict.</p>
+          <small class="credit">GIF: Amrutha Unni · <a href="https://commons.wikimedia.org/wiki/File:Cat_funny_gif.gif" target="_blank" rel="noopener">CC BY-SA 4.0</a></small>
+        </div>
       </article>
       <article class="meme">
-        <div class="meme-top"><span class="meme-no">MEME 03</span><span class="meme-emoji" aria-hidden="true">🐈‍⬛⚖️</span></div>
-        <h3>Cat court is now in session.</h3>
-        <p>The judge has reviewed the evidence. The judge has also decided it is nap o'clock.</p>
+        <div class="meme-photo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Punkin_%28the_cat%29.jpg" alt="Punkin the cat giving a hilariously confused look" loading="lazy">
+          <span class="meme-stamp">CAT COURT IS IN SESSION</span>
+        </div>
+        <div class="meme-copy">
+          <span class="meme-no">MEME 03 · THE JUDGE</span>
+          <h3>Judge Cat has reviewed the evidence.</h3>
+          <p>Sentence: one sincere conversation, zero dramatic excuses, and unlimited naps.</p>
+          <small class="credit">Photo: CWK-registolen · <a href="https://commons.wikimedia.org/wiki/File:Punkin_(the_cat).jpg" target="_blank" rel="noopener">CC0</a></small>
+        </div>
       </article>
-    </section>
-
-    <section class="quote" aria-label="A little reminder">
-      <p class="mini">A NOTE FROM THE DEPARTMENT</p>
-      <p>“You can be mad and still deserve patience, kindness, and a little cat meme.”</p>
-      <small>No rush. No pressure. Just room to feel heard. 💗</small>
     </section>
   </main>
   <nav aria-label="Page navigation">
