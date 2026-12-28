@@ -4,36 +4,55 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#fff4f7">
-  <title>Exhibit A: The Attitude Files</title>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <title>Exhibit A — The Attitude Files</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
   <style>
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:32px 18px 110px;background:linear-gradient(145deg,#fff9fb,#f7e3eb);font-family:Montserrat,sans-serif;color:#45323b;display:grid;place-items:center}
-    main{width:min(760px,100%);background:#fff;border:1px solid #efd4df;border-radius:30px;padding:clamp(24px,6vw,54px);box-shadow:0 18px 60px #79465c16;text-align:center}
-    .eyebrow{font-size:.75rem;font-weight:900;letter-spacing:.2em;color:#a64f70}.top-art{font-size:clamp(4rem,17vw,7rem);margin:14px 0}
-    h1{font:700 clamp(2.2rem,8vw,4rem)/1.08 'Playfair Display',serif;color:#b94f75;margin:12px 0}
-    .lead{line-height:1.8;color:#6b5660;max-width:560px;margin:0 auto 24px}
-    .evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:left}
-    .card{padding:18px;border-radius:20px;background:#fff2f6;border:1px solid #f1d5df;min-height:170px}
-    .card .emoji{font-size:2.6rem}.card b{display:block;color:#a64f70;margin:8px 0}.card p{margin:0;color:#705b64;line-height:1.6;font-size:.93rem}
-    .final{margin:22px 0 0;padding:18px;border-radius:18px;background:#f7e4ec;color:#934761;line-height:1.7;font-weight:700}
-    nav{position:fixed;inset:auto 14px max(14px,env(safe-area-inset-bottom));display:flex;justify-content:space-between;gap:12px}
-    button{border:0;border-radius:999px;padding:13px 20px;background:#f0d7e1;color:#543744;font:700 .9rem Montserrat,sans-serif;cursor:pointer}button.next{background:#b94f75;color:white}button:focus-visible{outline:3px solid #543744;outline-offset:4px}
-    @media(max-width:520px){.evidence{grid-template-columns:1fr}.card{min-height:0}}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:28px 16px 100px;background:radial-gradient(circle at 90% 0,#fff 0,#fff3f7 45%,#f4dce7 100%);font-family:'DM Sans',sans-serif;color:#49343e}
+    main{width:min(980px,100%);margin:auto;background:#fffdfd;border:1px solid #efd5df;border-radius:32px;padding:clamp(22px,5vw,54px);box-shadow:0 24px 80px #8f52651c}
+    .eyebrow{text-align:center;color:#a64f70;font-size:.75rem;font-weight:900;letter-spacing:.22em}.file-tag{display:inline-block;padding:8px 13px;background:#fff0f5;border:1px solid #efd0dc;border-radius:999px;color:#a64f70;font-size:.75rem;font-weight:800}
+    h1{font:800 clamp(2.35rem,8vw,4.8rem)/1.05 'Playfair Display',serif;color:#b94f75;text-align:center;margin:18px 0 12px}.lead{max-width:700px;margin:0 auto 28px;text-align:center;line-height:1.8;color:#725d66}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}.meme{overflow:hidden;border:1px solid #efd4df;border-radius:22px;background:#fff1f6}.meme img{width:100%;height:280px;object-fit:cover;display:block;background:#f7e3eb}.meme div{padding:16px 18px}.meme b{display:block;color:#a64f70;margin-bottom:6px}.meme p{margin:0;color:#705b64;line-height:1.6}
+    .evidence{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.card{position:relative;padding:20px;border-radius:20px;background:#fff8fa;border:1px solid #f0d9e3;min-height:150px}.card .number{position:absolute;right:15px;top:13px;color:#d7a5b8;font-weight:900;font-size:.75rem}.card .emoji{font-size:2rem}.card b{display:block;color:#a64f70;margin:8px 0}.card p{margin:0;color:#705b64;line-height:1.65}
+    .video{margin:28px 0;padding:18px;background:#fff1f6;border:1px solid #efd2de;border-radius:24px}.video h2{text-align:center;color:#a64f70;font-size:1.1rem;margin:0 0 7px}.video p{text-align:center;color:#765f69;margin:0 0 14px;font-size:.92rem}.video-frame{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#241923}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .report{margin-top:22px;padding:22px;border-radius:22px;background:linear-gradient(120deg,#fbe5ed,#fff2f6);text-align:center;color:#934761;line-height:1.8}.report strong{display:block;font:800 clamp(1.4rem,4vw,2rem) 'Playfair Display',serif;margin-bottom:6px}
+    nav{position:fixed;left:14px;right:14px;bottom:max(14px,env(safe-area-inset-bottom));display:flex;justify-content:space-between;gap:12px;pointer-events:none}button{pointer-events:auto;border:0;border-radius:999px;padding:13px 20px;background:#f0d7e1;color:#543744;font:800 .9rem 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 5px 18px #68435420}button.next{background:#b94f75;color:white}button:focus-visible{outline:3px solid #543744;outline-offset:4px}
+    @media(max-width:650px){.gallery,.evidence{grid-template-columns:1fr}.meme img{height:auto;max-height:360px;object-fit:contain}.card{min-height:0}}
   </style>
 </head>
 <body>
 <main>
   <p class="eyebrow">TOP SECRET • VERY UNOFFICIAL</p>
-  <div class="top-art" aria-hidden="true">📁🐱💗</div><img src="images/cat-court.svg" alt="A cartoon cat judge in a pastel courtroom" loading="lazy" style="display:block;width:min(100%,520px);height:auto;margin:10px auto 22px;border-radius:22px">
+  <div style="text-align:center"><span class="file-tag">📁 FILE A-001 • CLASSIFIED BY THE CAT COUNCIL</span></div>
   <h1>Exhibit A: The Attitude Files</h1>
-  <p class="lead">The investigation continues. We have collected four highly scientific observations. Please note: the research team is a cat with a clipboard.</p>
-  <section class="evidence">
-    <article class="card"><div class="emoji" aria-hidden="true">😤</div><b>Evidence 01</b><p>Can turn a tiny inconvenience into a full season finale.</p></article>
-    <article class="card"><div class="emoji" aria-hidden="true">👑</div><b>Evidence 02</b><p>Has main-character energy even while doing absolutely nothing.</p></article>
-    <article class="card"><div class="emoji" aria-hidden="true">🫣</div><b>Evidence 03</b><p>Says “I'm not mad” with the confidence of a thunderstorm.</p></article>
-    <article class="card"><div class="emoji" aria-hidden="true">🍓</div><b>Evidence 04</b><p>Still deserves kindness, snacks, and time to feel whatever she feels.</p></article>
+  <p class="lead">After months of extremely unserious research, our team has uncovered several patterns. The lead investigator is a cat who walked across the keyboard and accidentally approved the report.</p>
+
+  <section class="gallery" aria-label="Unique reaction memes">
+    <article class="meme">
+      <img src="https://media1.tenor.com/m/_nllSC6mh0AAAAAd/huh-confused-cat.gif" alt="A confused cat sprawled across a keyboard" loading="lazy">
+      <div><b>EXHIBIT A-1: THE CONFUSION PROTOCOL</b><p>When someone says “it's not that deep” after delivering a 46-slide explanation.</p></div>
+    </article>
+    <article class="meme">
+      <img src="https://media1.tenor.com/m/5JeBcKABkVIAAAAd/huh-side-eye-cat.gif" alt="A white cat giving a puzzled look" loading="lazy">
+      <div><b>EXHIBIT A-2: THE SILENT REVIEW</b><p>No words. No comments. Just a look that has its own legal department.</p></div>
+    </article>
   </section>
-  <div class="final">FINAL REPORT: 100% dramatic, 0% replaceable. The Ragebaiter is advised to communicate properly and keep the memes coming. 🫡</div>
+
+  <section class="evidence" aria-label="Collected observations">
+    <article class="card"><span class="number">01 / 04</span><div class="emoji">🎬</div><b>THE SEASON FINALE EFFECT</b><p>Can turn “okay” into a cliffhanger that leaves the audience waiting for part two.</p></article>
+    <article class="card"><span class="number">02 / 04</span><div class="emoji">👑</div><b>MAIN CHARACTER DETECTED</b><p>Background music appears to start whenever the room gets entered.</p></article>
+    <article class="card"><span class="number">03 / 04</span><div class="emoji">🧐</div><b>THE EYEBROW HAS SPOKEN</b><p>One eyebrow movement communicates an entire paragraph. Scientists remain confused.</p></article>
+    <article class="card"><span class="number">04 / 04</span><div class="emoji">🧸</div><b>SOFT SPOT CONFIRMED</b><p>Behind the dramatic commentary is a person who deserves patience, respect, and kindness.</p></article>
+    <article class="card"><span class="number">BONUS</span><div class="emoji">📱</div><b>REPLY SPEED: MYSTERIOUS</b><p>Sometimes the typing bubble appears. Sometimes it vanishes. A suspense series.</p></article>
+    <article class="card"><span class="number">BONUS</span><div class="emoji">🍟</div><b>SNACK DETECTOR: ADVANCED</b><p>Can detect a packet opening from three rooms away. NASA wants the technology.</p></article>
+  </section>
+
+  <section class="video">
+    <h2>THE FOOTAGE ROOM 🎥</h2>
+    <p>For research purposes. Obviously. The research team insists.</p>
+    <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/WEkSYw3o5is" title="Funny cat compilation video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+  </section>
+
+  <div class="report"><strong>FINAL REPORT: CASE CLOSED-ish.</strong> 100% iconic reactions. 0% scientific credibility. The Ragebaiter is instructed to communicate clearly, listen properly, and never underestimate the power of a well-timed snack. 🫡</div>
 </main>
 <nav aria-label="Page navigation"><button type="button" onclick="location.href='ComplaintDepartment.html'">← Previous</button><button class="next" type="button" onclick="location.href='ThankYouCard.html'">Back to the card →</button></nav>
 </body>
