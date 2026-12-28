@@ -1,30 +1,29 @@
-// Animate fade and navigation
-    function navigateWithFade(url) {
-      document.body.classList.add('fadeout');
-      setTimeout(() => {
-        window.location.href = url;
-      }, 700);
-    }
+(() => {
+  const centerBox = document.querySelector('.box[data-center="true"]');
+  const popup = document.getElementById('popupMessage');
+  const nextBtn = document.getElementById('nextBtn');
+  const backBtn = document.getElementById('backBtn');
 
-    const centerBox = document.querySelector('.box[data-center="true"]');
-    const popup = document.getElementById('popupMessage');
-    centerBox.addEventListener('click', function(){
-      if (!centerBox.classList.contains('filled')) {
-        centerBox.classList.add('filled');
-        centerBox.textContent = '💗';
-        centerBox.setAttribute('disabled', 'true');
-        popup.classList.add('active');
-        setTimeout(() => {
-          popup.classList.remove('active');
-          navigateWithFade('ThisIsForYou.html');
-        }, 1500);
-      }
-    });
+  function navigateWithFade(url) {
+    document.body.classList.add('fadeout');
+    window.setTimeout(() => { window.location.href = url; }, 450);
+  }
 
-    document.getElementById('nextBtn').addEventListener('click', () => {
-      navigateWithFade('ThisIsForYou.html');
+  if (centerBox && popup) {
+    centerBox.addEventListener('click', () => {
+      if (centerBox.disabled) return;
+      centerBox.disabled = true;
+      centerBox.classList.add('filled');
+      centerBox.textContent = '💗';
+      centerBox.setAttribute('aria-label', 'Heart completed');
+      popup.classList.add('active');
+      window.setTimeout(() => {
+        popup.classList.remove('active');
+        navigateWithFade('ThisIsForYou.html');
+      }, 1200);
     });
+  }
 
-    document.getElementById('backBtn').addEventListener('click', () => {
-      navigateWithFade('Sorry.html');
-    });
+  nextBtn?.addEventListener('click', () => navigateWithFade('ThisIsForYou.html'));
+  backBtn?.addEventListener('click', () => navigateWithFade('Sorry.html'));
+})();
