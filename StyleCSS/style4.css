@@ -229,7 +229,19 @@
       }
       .nav-button,
       .nav-button.next {
+        bottom: 12px;
+        width: calc(50% - 18px);
+        box-sizing: border-box;
+        padding: 13px 8px;
+        font-size: 0.9rem;
+        text-align: center;
+      }
+      .nav-button {
         left: 12px;
+        right: auto;
+      }
+      .nav-button.next {
+        left: auto;
         right: 12px;
       }
       .card-footer {
