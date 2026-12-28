@@ -11,12 +11,12 @@
     main{width:min(980px,100%);margin:auto;background:#fffdfd;border:1px solid #f0d5e0;border-radius:32px;padding:clamp(22px,5vw,54px);box-shadow:0 24px 80px #8f52651c}
     .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.stamp{border:2px dashed #c66b89;color:#a64f70;border-radius:10px;padding:9px 13px;font-size:.72rem;font-weight:900;letter-spacing:.13em;transform:rotate(-2deg)}.case{font-size:.75rem;font-weight:800;color:#b27b91;letter-spacing:.12em}
     h1{font:800 clamp(2.5rem,8vw,5rem)/1 'Playfair Display',serif;color:#b94f75;text-align:center;margin:30px 0 12px}.intro{max-width:690px;margin:0 auto 28px;text-align:center;line-height:1.8;color:#725d66}
-    .hero-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:26px 0}.meme{overflow:hidden;border-radius:22px;background:#fff1f6;border:1px solid #f0d3df}.meme img{width:100%;height:260px;object-fit:cover;display:block;background:#f7e3eb;transition:transform .35s ease}.meme:hover img{transform:scale(1.035)}.meme .copy{padding:17px 19px}.meme b{display:block;color:#a64f70;margin-bottom:6px}.meme p{margin:0;color:#705b64;line-height:1.6}
+    .charges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0}.charge{overflow:hidden;padding:0;border-radius:20px;background:#fff8fa;border:1px solid #f2dce5}.charge img{display:block;width:100%;height:230px;object-fit:cover;background:#f7e3eb}.charge .charge-copy{padding:17px 19px}.charge .emoji{font-size:1.7rem}.charge b{display:block;color:#a64f70;margin:7px 0}.charge p{margin:0;font-size:.95rem;line-height:1.65;color:#705b64}.meme{overflow:hidden;border-radius:22px;background:#fff1f6;border:1px solid #f0d3df}
     .charges{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.charge{padding:18px;border-radius:18px;background:#fff8fa;border:1px solid #f2dce5}.charge .emoji{font-size:2rem}.charge b{display:block;color:#a64f70;margin:8px 0}.charge p{margin:0;font-size:.92rem;line-height:1.6;color:#705b64}
-    .video{margin:28px 0;padding:18px;background:#fff1f6;border:1px solid #efd2de;border-radius:24px}.video h2{text-align:center;color:#a64f70;font-size:1.1rem;margin:0 0 7px}.video p{text-align:center;color:#765f69;margin:0 0 14px;font-size:.92rem}.video-frame{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:16px;background:#241923}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    
     .verdict{padding:20px;border-radius:20px;background:linear-gradient(120deg,#fbe5ed,#fff2f6);text-align:center;color:#934761;font-weight:800;line-height:1.7}.verdict small{display:block;margin-top:6px;font-weight:600;color:#a76c82}
     nav{position:fixed;left:14px;right:14px;bottom:max(14px,env(safe-area-inset-bottom));display:flex;justify-content:space-between;gap:12px;pointer-events:none}button{pointer-events:auto;border:0;border-radius:999px;padding:13px 20px;background:#f0d7e1;color:#543744;font:800 .9rem 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 5px 18px #68435420}button.next{background:#b94f75;color:white}button:focus-visible{outline:3px solid #543744;outline-offset:4px}
-    @media(max-width:650px){.hero-grid{grid-template-columns:1fr}.meme img{height:auto;max-height:360px;object-fit:contain}.charges{grid-template-columns:1fr}.top{justify-content:center}.case{width:100%;text-align:center}}
+    @media(max-width:650px){.charges{grid-template-columns:1fr}.charge img{height:auto;max-height:320px;object-fit:cover}.top{justify-content:center}.case{width:100%;text-align:center}}.meme img{height:auto;max-height:360px;object-fit:contain}.charges{grid-template-columns:1fr}.top{justify-content:center}.case{width:100%;text-align:center}}
   </style>
   <link rel="stylesheet" href="StyleCSS/redesign.css?v=1">
 </head>
@@ -26,26 +26,7 @@
   <h1>The Complaint Department</h1>
   <p class="intro">Welcome, madam. We received your complaint that the teasing is “too much”. The department reviewed it and found that your dramatic reactions have only encouraged further investigation. 😭</p>
 
-  <section class="hero-grid" aria-label="Reaction memes">
-    <article class="meme">
-      <img src="images/images%20(2).jpg" alt="A white cat giving a deeply unimpressed side-eye" loading="lazy">
-      <div class="copy"><b>WHEN YOU SAY “I AM NOT DRAMATIC”</b><p>Madam, this cat has seen your evidence. The denial is not helping your case. 😭</p></div>
-    </article>
-    <article class="meme">
-      <img src="images/images%20(4).jpg" alt="A suspicious-looking grey and white cat sitting on a couch" loading="lazy">
-      <div class="copy"><b>YOU AFTER SAYING “WHATEVER”</b><p>We know there is a 9-page follow-up statement coming. Take your time. 😂</p></div>
-    </article>
-    <article class="meme">
-      <img src="https://inkythuatso.com/uploads/thumbnails/800/2023/01/meme-meo-hai-huoc-troll-bua-2-28-08-05-26.jpg" alt="A white cat giving an extremely skeptical side-eye" loading="lazy">
-      <div class="copy"><b>WHEN I SAY “ONE TINY JOKE”</b><p>That look says the joke has been forwarded to the Supreme Court. 😭</p></div>
-    </article>
-    <article class="meme">
-      <img src="https://images7.memedroid.com/images/UPLOADED456/68526eb09e047.jpeg" alt="An orange cat staring blankly at the invisible camera" loading="lazy">
-      <div class="copy"><b>THE INVISIBLE CAMERA MOMENT</b><p>Me looking at the camera after you roast me and somehow become the victim. 😂</p></div>
-    </article>
-  </section>
-
-  <section class="charges" aria-label="Official complaints">
+<section class="charges" aria-label="Official complaints">
     <article class="charge"><div class="emoji">📢</div><b>CHARGE 01: “I AM NOT MAD”</b><p>Delivered with the energy of a principal calling an emergency assembly.</p></article>
     <article class="charge"><div class="emoji">🧾</div><b>CHARGE 02: The one-word reply</b><p>“Hmm.” “Okay.” “Fine.” Three words, approximately 400 possible meanings.</p></article>
     <article class="charge"><div class="emoji">🧠</div><b>CHARGE 03: Secret tests</b><p>You expect me to guess what is wrong. Madam, I am still learning the syllabus.</p></article>
@@ -54,6 +35,18 @@
     <article class="charge"><div class="emoji">🕵️</div><b>CHARGE 06: Being too easy to tease</b><p>One tiny joke and suddenly I am public enemy number one. Worth it? The jury is giggling.</p></article>
   </section>
 
+  <div class="verdict">FINAL VERDICT: Madam is guilty of being dramatically adorable and taking every tease straight to the Supreme Court. <small>But seriously: your feelings matter, and the teasing stops whenever you want it to. Case adjourned. 🐾</small></div>
+</main>
+<nav aria-label="Page navigation"><button type="button" onclick="location.href='NextChapter.html'">← Back to chapters</button><button class="next" type="button" onclick="location.href='ExhibitA.html'">Open Exhibit A →</button></nav>
+</body>
+</html  <section class="charges" aria-label="Complaints, each with its own cat meme">
+    <article class="charge"><img src="https://inkythuatso.com/uploads/thumbnails/800/2023/01/meme-meo-hai-huoc-troll-bua-2-28-08-05-26.jpg" alt="Skeptical white cat giving side-eye" loading="lazy"><div class="charge-copy"><div class="emoji">📢</div><b>CHARGE 01: “I AM NOT MAD”</b><p>Delivered with the energy of a principal calling an emergency assembly.</p></div></article>
+    <article class="charge"><img src="https://i.imgflip.com/a8fmyp.png" alt="Grumpy orange cat peeking around furniture" loading="lazy"><div class="charge-copy"><div class="emoji">🧾</div><b>CHARGE 02: The one-word reply</b><p>“Hmm.” “Okay.” “Fine.” Three words, approximately 400 possible meanings.</p></div></article>
+    <article class="charge"><img src="https://s.yimg.com/ny/api/res/1.2/wjTxuSm4R5M6V_LYZsKREg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTczOA--/https%3A/media.zenfs.com/en/aol_bored_panda_979/75ee716da1ee11a411715d9682e6f262" alt="Grey cat giving an intense sideways glance" loading="lazy"><div class="charge-copy"><div class="emoji">🧠</div><b>CHARGE 03: Secret tests</b><p>You expect me to guess what is wrong. Madam, I am still learning the syllabus.</p></div></article>
+    <article class="charge"><img src="https://i.chzbgr.com/full/10440147200/hF3F65C72/hide-feelings-well-looking-at-people-dont-like" alt="Judgmental black cat" loading="lazy"><div class="charge-copy"><div class="emoji">🍪</div><b>CHARGE 04: Selective innocence</b><p>Causes chaos, looks adorable, then asks “what did I do?” Case file is 86 pages long.</p></div></article>
+    <article class="charge"><img src="https://us-tuna-sounds-images.voicemod.net/553815bf-b2c2-4258-9eff-7066fa414947-1660957954034.jpg" alt="Skeptical tabby cat reacting to information" loading="lazy"><div class="charge-copy"><div class="emoji">🎭</div><b>CHARGE 05: The dramatic exit</b><p>Leaves the chat but stays spiritually online to check if I noticed.</p></div></article>
+    <article class="charge"><img src="https://kartinkof.club/uploads/posts/2022-03/1648208402_14-kartinkof-club-p-kot-rizhii-mem-15.jpg" alt="Suspicious ginger cat" loading="lazy"><div class="charge-copy"><div class="emoji">🕵️</div><b>CHARGE 06: Being too easy to tease</b><p>One tiny joke and suddenly I am public enemy number one. Worth it? The jury is giggling.</p></div></article>
+  </section>
   <div class="verdict">FINAL VERDICT: Madam is guilty of being dramatically adorable and taking every tease straight to the Supreme Court. <small>But seriously: your feelings matter, and the teasing stops whenever you want it to. Case adjourned. 🐾</small></div>
 </main>
 <nav aria-label="Page navigation"><button type="button" onclick="location.href='NextChapter.html'">← Back to chapters</button><button class="next" type="button" onclick="location.href='ExhibitA.html'">Open Exhibit A →</button></nav>
