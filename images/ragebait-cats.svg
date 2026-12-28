@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title id="title">Two playful pastel cats</title><desc id="desc">Two cartoon cats sit side by side beneath floating pink hearts.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#f6dce7"/></linearGradient></defs>
+<rect width="900" height="520" rx="42" fill="url(#bg)"/>
+<circle cx="450" cy="260" r="190" fill="#fff" opacity=".48"/>
+<g transform="translate(190 115)">
+<path d="M50 90 24 8 112 52M320 90 346 8 258 52" fill="#e9a9bf" stroke="#8b596d" stroke-width="9" stroke-linejoin="round"/>
+<path d="M55 80Q185 -10 315 80V240Q315 365 185 365T55 240Z" fill="#fff0f5" stroke="#8b596d" stroke-width="10"/>
+<path d="M92 170q22 -24 44 0M234 170q22 -24 44 0" fill="none" stroke="#614653" stroke-width="10" stroke-linecap="round"/>
+<path d="M170 205q15 13 30 0" fill="none" stroke="#bb6d8a" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="112" cy="210" rx="20" ry="12" fill="#f3b7c9"/><ellipse cx="258" cy="210" rx="20" ry="12" fill="#f3b7c9"/>
+<path d="M185 192l-13 12h26z" fill="#bd7890"/>
+<path d="M85 245l-48 8m50 10-44 23m224-41 48 8m-50 10 44 23" stroke="#8b596d" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g transform="translate(495 150)">
+<path d="M42 74 25 5 102 44M290 74 307 5 230 44" fill="#c6b6e9" stroke="#665a83" stroke-width="9" stroke-linejoin="round"/>
+<path d="M48 70Q166 -8 284 70V220Q284 340 166 340T48 220Z" fill="#eee9ff" stroke="#665a83" stroke-width="10"/>
+<path d="M82 160q20 -24 40 0M210 160q20 -24 40 0" fill="none" stroke="#514763" stroke-width="10" stroke-linecap="round"/>
+<path d="M151 193q15 12 30 0" fill="none" stroke="#967bbd" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="100" cy="200" rx="18" ry="11" fill="#e9b6d0"/><ellipse cx="232" cy="200" rx="18" ry="11" fill="#e9b6d0"/>
+<path d="M166 182l-12 11h24z" fill="#aa7eaa"/>
+<path d="M78 232l-42 8m44 10-40 20m214-38 42 8m-44 10 40 20" stroke="#665a83" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g fill="#e58bab"><path d="M450 60c-22-27-62 3 0 52 62-49 22-79 0-52Z"/><path d="M760 110c-13-16-37 2 0 31 37-29 13-47 0-31Z"/><path d="M130 360c-13-16-37 2 0 31 37-29 13-47 0-31Z"/></g>
+<text x="450" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#91516c">THE OFFICIAL DRAMA DUO</text>
+</svg>
