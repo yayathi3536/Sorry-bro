@@ -1,0 +1,102 @@
+name: Validate and deploy GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate local page links and assets
+        shell: bash
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlparse, unquote
+          import sys
+
+          root = Path(".").resolve()
+          html_files = sorted(root.rglob("*.html"))
+          errors = []
+
+          class ReferenceParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.references = []
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  for key in ("href", "src"):
+                      value = attrs.get(key)
+                      if value:
+                          self.references.append(value.strip())
+
+              def handle_startendtag(self, tag, attrs):
+                  self.handle_starttag(tag, attrs)
+
+          for html_file in html_files:
+              parser = ReferenceParser()
+              try:
+                  parser.feed(html_file.read_text(encoding="utf-8"))
+              except Exception as exc:
+                  errors.append(f"{html_file}: could not parse HTML ({exc})")
+                  continue
+
+              for reference in parser.references:
+                  parsed = urlparse(reference)
+                  if not reference or parsed.scheme or parsed.netloc or reference.startswith("//"):
+                      continue
+                  local_path = unquote(parsed.path)
+                  if not local_path:
+                      continue
+                  target = (html_file.parent / local_path).resolve()
+                  if not target.exists():
+                      errors.append(f"{html_file}: missing local reference '{reference}'")
+
+          if errors:
+              print("Local reference validation failed:")
+              print("\\n".join(f"- {error}" for error in errors))
+              sys.exit(1)
+
+          print(f"Validated {len(html_files)} HTML pages; all local href/src references exist.")
+          PY
+
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p _site
+          rsync -a --exclude='.git' --exclude='.github' --exclude='_site' ./ _site/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
