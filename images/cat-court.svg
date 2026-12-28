@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title id="title">Cat court illustration</title><desc id="desc">A tiny cartoon cat judge sits behind a pink courtroom desk with a heart-shaped gavel.</desc>
+<defs><linearGradient id="courtbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9fb"/><stop offset="1" stop-color="#f3dce8"/></linearGradient></defs>
+<rect width="900" height="520" rx="42" fill="url(#courtbg)"/>
+<path d="M110 350h680v92H110z" rx="18" fill="#d88ba7"/><path d="M110 350h680v18H110z" fill="#b96c8b"/>
+<g transform="translate(300 72)">
+<path d="M62 98 28 4 132 58M438 98 472 4 368 58" fill="#d7c7ed" stroke="#665a83" stroke-width="11" stroke-linejoin="round"/>
+<path d="M66 84Q250-32 434 84V260Q434 398 250 398T66 260Z" fill="#f3edff" stroke="#665a83" stroke-width="11"/>
+<path d="M125 195q25-28 50 0m150 0q25-28 50 0" fill="none" stroke="#514763" stroke-width="11" stroke-linecap="round"/>
+<path d="M238 230q12 14 24 0" fill="none" stroke="#a06f9b" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="155" cy="236" rx="24" ry="14" fill="#efb4ca"/><ellipse cx="345" cy="236" rx="24" ry="14" fill="#efb4ca"/>
+<path d="M250 213l-16 14h32z" fill="#aa7eaa"/>
+<path d="M100 260h300v80H100z" fill="#8d6d9e" opacity=".16"/>
+<path d="M112 82h276v54H112z" fill="#9c7bb3" opacity=".25"/>
+</g>
+<g transform="translate(690 270) rotate(-28)"><path d="M0 0h26v125H0z" fill="#bb7892"/><path d="M-28-18h82v40h-82z" rx="18" fill="#e9a4bd"/><path d="M13-28c-15-18-42 2 0 34 42-32 15-52 0-34Z" fill="#d66e97"/></g>
+<text x="450" y="485" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#86506a">COURT IS NOW IN SESSION</text>
+</svg>
