@@ -27,3 +27,14 @@ body.cozy-calm:has(.apology-art)::before{content:"";position:fixed;inset:0;z-ind
 body.cozy-calm:has(.apology-art)>*{position:relative;z-index:1}
 body.cozy-calm:has(.apology-art)>nav{z-index:5}
 body.cozy-soft{background:radial-gradient(ellipse at 50% -10%,#fff 0%,#fffaf5 45%,#f8e9ef 100%) fixed}
+
+/* A shared, layered backdrop across the whole story — soft colour, tiny paper grain, no clutter. */
+body.cozy-romantic,body.cozy-soft,body.cozy-calm{background-color:#fff8f7;background-image:radial-gradient(ellipse at 8% 12%,rgba(235,190,207,.46),transparent 30%),radial-gradient(ellipse at 92% 20%,rgba(218,204,239,.38),transparent 28%),radial-gradient(ellipse at 82% 88%,rgba(242,205,216,.42),transparent 32%),radial-gradient(ellipse at 18% 90%,rgba(226,215,242,.34),transparent 29%),linear-gradient(135deg,#fffaf7 0%,#fff4f6 52%,#f7f0fa 100%);background-attachment:fixed}
+body.cozy-romantic{background-image:radial-gradient(ellipse at 8% 12%,rgba(239,188,207,.5),transparent 30%),radial-gradient(ellipse at 92% 20%,rgba(222,203,239,.34),transparent 28%),radial-gradient(ellipse at 82% 88%,rgba(242,205,216,.42),transparent 32%),radial-gradient(ellipse at 18% 90%,rgba(226,215,242,.32),transparent 29%),linear-gradient(135deg,#fffaf7 0%,#fff2f5 52%,#f7effa 100%)}
+body.cozy-soft{background-image:radial-gradient(ellipse at 10% 12%,rgba(237,197,211,.42),transparent 31%),radial-gradient(ellipse at 92% 16%,rgba(211,202,235,.38),transparent 29%),radial-gradient(ellipse at 84% 88%,rgba(239,211,220,.4),transparent 32%),radial-gradient(ellipse at 14% 90%,rgba(224,215,240,.3),transparent 30%),linear-gradient(135deg,#fffaf8 0%,#fff5f6 52%,#f5f0fa 100%)}
+body.cozy-dark{background-image:radial-gradient(ellipse at 8% 8%,rgba(198,132,159,.38),transparent 30%),radial-gradient(ellipse at 92% 18%,rgba(153,133,184,.32),transparent 29%),radial-gradient(ellipse at 85% 90%,rgba(201,145,168,.32),transparent 33%),linear-gradient(145deg,#f7e9ef 0%,#f0e1ed 55%,#e9e2f2 100%);background-attachment:fixed}
+body.cozy-romantic::before,body.cozy-soft::before,body.cozy-calm::before,body.cozy-dark::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.24;background-image:radial-gradient(rgba(132,83,105,.22) .65px,transparent .8px);background-size:24px 24px;mask-image:linear-gradient(to bottom,black 0%,rgba(0,0,0,.55) 55%,transparent 100%)}
+body.cozy-romantic>*,body.cozy-soft>*,body.cozy-calm>*,body.cozy-dark>*{position:relative;z-index:1}
+body.cozy-romantic>nav,body.cozy-soft>nav,body.cozy-calm>nav,body.cozy-dark>nav{z-index:30}
+@media(prefers-reduced-motion:reduce){body.cozy-romantic,body.cozy-soft,body.cozy-calm,body.cozy-dark{background-attachment:scroll}}
+
