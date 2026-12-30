@@ -6,7 +6,7 @@ window.fadeTo = (url) => {
     return;
   }
   document.body.classList.add('fadeout');
-  window.setTimeout(() => window.location.assign(url), 350);
+  window.setTimeout(() => window.location.assign(url), 400);
 };
 
 // Apply the same transition to ordinary same-page HTML links without breaking
