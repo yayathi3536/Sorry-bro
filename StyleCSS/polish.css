@@ -25,3 +25,8 @@ body:has(.music-card) .nav-btn.next{background:#b66c83;color:#fff}
 @media(max-width:700px){body:has(.music-card) .center-container{flex-direction:column;justify-content:flex-start;padding-bottom:28px}body:has(.music-card) .nav-btn{position:static;width:100%;margin-top:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(min-width:1200px){.stamp-svg{width:160px!important;height:160px!important;left:-60px!important;bottom:-48px!important}body:has(.letter-card) .button-row{margin-top:72px!important}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

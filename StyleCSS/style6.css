@@ -126,7 +126,7 @@ body.fadeout { opacity: 0; }
 .back-btn {
   position: fixed;
   left: 24px;
-  bottom: 24px;
+  bottom: max(24px, env(safe-area-inset-bottom));
   z-index: 30;
   background: #f8dff0;
   color: #555;
@@ -164,5 +164,5 @@ body.fadeout { opacity: 0; }
   .thank-footnote { font-size: clamp(1.05rem,4.5vw,1.3rem); line-height: 1.4; margin: 16px auto 4px; }
   .next-chapter-entry { gap: 7px; padding: 10px 12px; }
   .next-chapter-entry strong { font-size: clamp(1.8rem,8vw,2.4rem); }
-  .back-btn { left: 50%; bottom: 10px; transform: translateX(-50%); padding: 11px 28px; font-size: .95rem; white-space: nowrap; }
+  .back-btn { left: 50%; bottom: max(10px, env(safe-area-inset-bottom)); transform: translateX(-50%); padding: 11px 28px; font-size: .95rem; white-space: nowrap; }
 }
