@@ -1,0 +1,17 @@
+/* Cozy scrapbook layer — loaded after page styles, redesign and polish. */
+:root{--cozy-cream:#fffaf5;--cozy-paper:#fffdf9;--cozy-blush:#fbe7ee;--cozy-rose:#c06a86;--cozy-rose-deep:#98405f;--cozy-lavender:#cfc3e8;--cozy-ink:#44343a;--cozy-line:#efd9e2;--cozy-shadow:0 14px 40px rgba(111,75,79,.10);--cozy-ease:cubic-bezier(.22,.61,.36,1)}
+body:not(:has(.hero)){background:radial-gradient(ellipse at 50% -10%,#fff 0%,rgba(255,250,246,.95) 38%,rgba(248,232,236,.96) 100%) fixed;color:var(--cozy-ink)}
+[data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .7s var(--cozy-ease),transform .7s var(--cozy-ease)}
+[data-reveal].is-visible{opacity:1;transform:none}
+.cozy-sprinkle{position:absolute;z-index:0;pointer-events:none;user-select:none;font-size:1rem;line-height:1;opacity:0;animation:cozyFloat var(--dur,7s) var(--cozy-ease) var(--delay,0s) infinite}
+@keyframes cozyFloat{0%{opacity:0;transform:translateY(8px) scale(.85) rotate(-6deg)}15%{opacity:.62}50%{opacity:.38;transform:translateY(-14px) scale(1) rotate(4deg)}85%{opacity:.14}100%{opacity:0;transform:translateY(-30px) scale(.9) rotate(-4deg)}}
+.cozy-twinkle{position:relative;display:inline-block}.cozy-twinkle:after{content:"✦";position:absolute;top:-.45em;right:-.8em;font-size:.55em;color:var(--cozy-rose);opacity:0;animation:cozyTwinkle 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes cozyTwinkle{0%,100%{opacity:0;transform:scale(.6)}45%{opacity:.82;transform:scale(1) rotate(12deg)}}
+.cozy-bob{animation:cozyBob 5.5s ease-in-out infinite}@keyframes cozyBob{0%,100%{transform:translateY(0) rotate(-.7deg)}50%{transform:translateY(-5px) rotate(.7deg)}}
+.cozy-tape{position:relative}.cozy-tape:before{content:"";position:absolute;z-index:2;top:-9px;left:50%;transform:translateX(-50%) rotate(-2deg);width:76px;height:18px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.55) 0 6px,rgba(242,201,214,.55) 6px 12px);border-left:1px dashed rgba(192,106,134,.3);border-right:1px dashed rgba(192,106,134,.3);border-radius:2px;pointer-events:none}
+@media(hover:hover){button,.cta,.nav-btn,.nav-button,.button,.chapter-links a,.next-chapter-entry{transition:transform .18s var(--cozy-ease),box-shadow .2s var(--cozy-ease),background-color .2s var(--cozy-ease),border-color .2s var(--cozy-ease)}}
+button:active,.cta:active,.nav-btn:active,.nav-button:active,.button:active,.chapter-links a:active,.next-chapter-entry:active{transform:scale(.97) translateY(1px)}
+.charge:hover,.evidence .card:hover,.chapter-links a:hover,.next-chapter-entry:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(111,75,79,.12)}
+body.cozy-enter{animation:cozyPageIn .5s var(--cozy-ease) both}@keyframes cozyPageIn{from{opacity:0}to{opacity:1}}
+body.fadeout{opacity:0;transition:opacity .4s ease;animation:none}
+@media(prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}.cozy-sprinkle,.cozy-bob,body.cozy-enter{animation:none}.cozy-twinkle:after{animation:none;opacity:0}button:active,.cta:active,.nav-btn:active,.nav-button:active,.button:active,.chapter-links a:active,.next-chapter-entry:active{transform:none}}
