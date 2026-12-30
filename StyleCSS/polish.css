@@ -18,7 +18,7 @@ body:has(.chapter-links){display:flex;flex-direction:column;justify-content:cent
 body>nav[aria-label="Page navigation"]{left:0!important;right:0!important;bottom:0!important;z-index:30;justify-content:center!important;padding:10px 14px max(10px,env(safe-area-inset-bottom));background:rgba(255,250,246,.93);border-top:1px solid var(--hair);backdrop-filter:blur(8px)}
 .charge img,.evidence .card img{height:auto!important;max-height:none!important;aspect-ratio:4/3;object-fit:contain!important;background:#f6e8ea}
 body:has(.letter-card){overflow-x:clip}
-.letter-text span,.letter-card h4 span{font-size:1.2em!important}
+.letter-text span,.letter-card h4 span{font-size:1.2em}
 @media(max-width:1199px){.stamp-svg{width:96px!important;height:96px!important;left:-4px!important;bottom:-52px!important}.top-img{width:96px!important;right:-4px!important;top:-52px!important;border-radius:16px}body:has(.letter-card) .button-row{margin-top:72px!important}}
 body:has(.music-card) .nav-btn{background:var(--sheet);color:var(--berry);border:1px solid var(--hair)}
 body:has(.music-card) .nav-btn.next{background:#b66c83;color:#fff}
