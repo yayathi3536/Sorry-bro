@@ -89,6 +89,12 @@ jobs:
           print(f"Validated {len(html_files)} HTML pages and {len(js_files)} JS files; all local references exist.")
           PY
 
+      - name: Validate JS syntax
+        run: |
+          for f in $(find . -name '*.js' -not -path './node_modules/*'); do
+            node --check "$f" || exit 1
+          done
+
       - name: Prepare Pages artifact
         run: |
           mkdir -p _site

@@ -15,3 +15,11 @@ button:active,.cta:active,.nav-btn:active,.nav-button:active,.button:active,.cha
 body.cozy-enter{animation:cozyPageIn .5s var(--cozy-ease) both}@keyframes cozyPageIn{from{opacity:0}to{opacity:1}}
 body.fadeout{opacity:0;transition:opacity .4s ease;animation:none}
 @media(prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}.cozy-sprinkle,.cozy-bob,body.cozy-enter{animation:none}.cozy-twinkle:after{animation:none;opacity:0}button:active,.cta:active,.nav-btn:active,.nav-button:active,.button:active,.chapter-links a:active,.next-chapter-entry:active{transform:none}}
+
+/* Page-specific handwritten notes and the finale pin. */
+.cozy-note{position:relative;z-index:1;margin:12px 0;color:var(--cozy-rose-deep,#98405f);font-family:"Dancing Script","Segoe Script",cursive;font-size:clamp(1rem,2.4vw,1.28rem);line-height:1.35;font-weight:700}
+.cozy-note-center{text-align:center}.cozy-note-right{text-align:right}
+.cozy-pin{position:relative}.cozy-pin::after{content:"";position:absolute;z-index:4;top:11px;left:13px;width:13px;height:13px;border:2px solid rgba(255,255,255,.9);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,#d88ba5 30% 65%,#a94f70 70%);box-shadow:0 2px 5px rgba(80,45,60,.2);pointer-events:none}
+body.cozy-romantic{background:radial-gradient(ellipse at 50% -10%,#fff 0%,#fffaf5 42%,#f8e8ef 100%) fixed}
+body.cozy-calm{background:radial-gradient(ellipse at 50% -10%,#fff 0%,#fffaf7 48%,#f8edf0 100%) fixed}
+body.cozy-soft{background:radial-gradient(ellipse at 50% -10%,#fff 0%,#fffaf5 45%,#f8e9ef 100%) fixed}
