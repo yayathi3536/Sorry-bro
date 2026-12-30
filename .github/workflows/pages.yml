@@ -73,7 +73,7 @@ jobs:
                   if not target.exists():
                       errors.append(f"{html_file}: missing local reference '{reference}'")
 
-          js_pattern = re.compile(r"""['"]([A-Za-z0-9_./-]+\\.html)['"]""")
+          js_pattern = re.compile(r"""['"]([A-Za-z0-9_./-]+\.html)['"]""")
           for js_file in js_files:
               source = js_file.read_text(encoding="utf-8", errors="ignore")
               for match in js_pattern.finditer(source):
@@ -83,7 +83,7 @@ jobs:
 
           if errors:
               print("Local reference validation failed:")
-              print("\\n".join(f"- {e}" for e in errors))
+              print("\n".join(f"- {e}" for e in errors))
               sys.exit(1)
 
           print(f"Validated {len(html_files)} HTML pages and {len(js_files)} JS files; all local references exist.")
@@ -92,10 +92,10 @@ jobs:
       - name: Prepare Pages artifact
         run: |
           mkdir -p _site
-          rsync -a \\
-            --exclude='.git' --exclude='.github' --exclude='_site' \\
-            --exclude='node_modules' --exclude='.DS_Store' --exclude='Thumbs.db' \\
-            --exclude='*.md' --exclude='.gitignore' --exclude='.env*' \\
+          rsync -a \
+            --exclude='.git' --exclude='.github' --exclude='_site' \
+            --exclude='node_modules' --exclude='.DS_Store' --exclude='Thumbs.db' \
+            --exclude='*.md' --exclude='.gitignore' --exclude='.env*' \
             ./ _site/
 
       - name: Configure GitHub Pages
