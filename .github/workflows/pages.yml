@@ -29,10 +29,11 @@ jobs:
           from html.parser import HTMLParser
           from pathlib import Path
           from urllib.parse import urlparse, unquote
-          import sys
+          import re, sys
 
           root = Path(".").resolve()
           html_files = sorted(root.rglob("*.html"))
+          js_files = sorted(root.rglob("*.js"))
           errors = []
 
           class ReferenceParser(HTMLParser):
@@ -41,11 +42,14 @@ jobs:
                   self.references = []
 
               def handle_starttag(self, tag, attrs):
-                  attrs = dict(attrs)
-                  for key in ("href", "src"):
-                      value = attrs.get(key)
-                      if value:
+                  for key, value in attrs:
+                      if key in ("href", "src", "poster", "data") and value:
                           self.references.append(value.strip())
+                      elif key == "srcset" and value:
+                          for part in value.split(","):
+                              url = part.strip().split()[0] if part.strip() else ""
+                              if url:
+                                  self.references.append(url)
 
               def handle_startendtag(self, tag, attrs):
                   self.handle_starttag(tag, attrs)
@@ -69,18 +73,30 @@ jobs:
                   if not target.exists():
                       errors.append(f"{html_file}: missing local reference '{reference}'")
 
+          js_pattern = re.compile(r"""['"]([A-Za-z0-9_./-]+\\.html)['"]""")
+          for js_file in js_files:
+              source = js_file.read_text(encoding="utf-8", errors="ignore")
+              for match in js_pattern.finditer(source):
+                  target = (root / unquote(match.group(1))).resolve()
+                  if not target.exists():
+                      errors.append(f"{js_file}: missing HTML target '{match.group(1)}'")
+
           if errors:
               print("Local reference validation failed:")
-              print("\\n".join(f"- {error}" for error in errors))
+              print("\\n".join(f"- {e}" for e in errors))
               sys.exit(1)
 
-          print(f"Validated {len(html_files)} HTML pages; all local href/src references exist.")
+          print(f"Validated {len(html_files)} HTML pages and {len(js_files)} JS files; all local references exist.")
           PY
 
       - name: Prepare Pages artifact
         run: |
           mkdir -p _site
-          rsync -a --exclude='.git' --exclude='.github' --exclude='_site' ./ _site/
+          rsync -a \\
+            --exclude='.git' --exclude='.github' --exclude='_site' \\
+            --exclude='node_modules' --exclude='.DS_Store' --exclude='Thumbs.db' \\
+            --exclude='*.md' --exclude='.gitignore' --exclude='.env*' \\
+            ./ _site/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
