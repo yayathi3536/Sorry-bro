@@ -3,14 +3,14 @@ const images = [
       document.getElementById("image1"),
       document.getElementById("image2"),
     ];
-    const captions = ["Some Flowers For You", "I &lt;3 You Card", "Hehe"];
+    const captions = ["Some Flowers For You", "I <3 You Card", "Hehe"];
     let current = 0;
 
     function showImage(n) {
       images.forEach((img, idx) => {
         img.classList.toggle("active", idx === n);
       });
-      document.getElementById("carousel-caption").innerHTML = captions[n];
+      document.getElementById("carousel-caption").textContent = captions[n];
       current = n;
     }
     function prevImage() {
@@ -23,8 +23,7 @@ const images = [
     showImage(0);
 
     function navigateWithFade(url) {
-      document.body.style.transition = "opacity 0.7s ease";
-      document.body.style.opacity = 0;
+      document.body.classList.add("fadeout");
       setTimeout(() => {
         window.location.href = url;
       }, 700);
