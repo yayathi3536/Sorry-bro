@@ -86,3 +86,16 @@ body:has(.charges) nav button,body:has(.evidence) nav button{padding:13px 20px!i
  body:has(.charges) nav button,body:has(.evidence) nav button{padding:11px 13px!important;font-size:.78rem!important}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* New scrapbook-style visual artifacts */
+body{position:relative;isolation:isolate}
+body::before{content:"";position:fixed;z-index:0;pointer-events:none;top:14px;right:12px;width:clamp(72px,11vw,132px);height:clamp(72px,11vw,132px);background:url("../images/sticker-pack.svg") center/contain no-repeat;opacity:.78;transform:rotate(8deg)}
+body::after{content:"✦  ♥  ✧";position:fixed;z-index:0;pointer-events:none;left:14px;top:42%;color:#d887a5;font-size:clamp(1.2rem,3vw,2.1rem);letter-spacing:.22em;opacity:.42;transform:rotate(-12deg)}
+main,.page,.container,.outer-container,.center-card-wrap{position:relative;z-index:1}
+.page::after,.thank-card::after,.letter-card::after{content:"CUTIE CERTIFIED";position:absolute;right:16px;bottom:14px;padding:7px 10px;border:1.5px dashed #d68ba7;border-radius:8px;color:#a64f70;background:#fff8fb;font-size:.58rem;font-weight:900;letter-spacing:.12em;transform:rotate(-5deg);opacity:.85;pointer-events:none}
+.illustration,.card-image-section,.apology-art,.chapter-art{position:relative}
+.illustration::after,.card-image-section::after{content:"✧";position:absolute;right:-12px;top:-16px;color:#d77f9f;font-size:2.3rem;text-shadow:0 3px 10px #fff;pointer-events:none}
+.next-chapter-entry{position:relative;overflow:visible}
+.next-chapter-entry::before{content:"BONUS ROUND";position:absolute;top:-13px;right:16px;padding:6px 10px;border-radius:8px;background:#ffe2ec;color:#9a4665;font-size:.6rem;font-weight:900;letter-spacing:.12em;transform:rotate(4deg)}
+.meme img,.charge img,.card img{background:#f7e3eb}
+@media(max-width:700px){body::before{top:8px;right:4px;width:70px;height:70px;opacity:.55}body::after{display:none}.page::after,.thank-card::after,.letter-card::after{font-size:.48rem;right:8px;bottom:8px}}
