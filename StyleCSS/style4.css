@@ -4,7 +4,7 @@
       font-family: "Montserrat", sans-serif;
       margin: 0;
       color: #2c2c2c;
-      transition: opacity 0.7s ease;
+      transition: opacity .4s ease;
       opacity: 1;
     }
     body.fadeout {

@@ -78,11 +78,7 @@
     else audio.pause();
   });
 
-  const navigateWithFade = (url) => {
-    document.body.classList.add('fadeout');
-    window.setTimeout(() => { window.location.href = url; }, 450);
-  };
-  backBtn?.addEventListener('click', () => navigateWithFade('SpecialCard.html'));
-  nextBtn?.addEventListener('click', () => navigateWithFade('ThankYouCard.html'));
+  backBtn?.addEventListener('click', () => window.fadeTo('SpecialCard.html'));
+  nextBtn?.addEventListener('click', () => window.fadeTo('ThankYouCard.html'));
   setStatus(false);
 })();

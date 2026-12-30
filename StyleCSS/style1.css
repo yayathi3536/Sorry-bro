@@ -17,7 +17,7 @@
       display:flex;
       align-items:stretch;
       justify-content:center;
-      transition: opacity 0.7s;
+      transition: opacity .4s ease;
       opacity: 1;
     }
     body.fadeout {

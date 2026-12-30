@@ -22,17 +22,10 @@ const images = [
     // Ensure the correct caption/image set initially
     showImage(0);
 
-    function navigateWithFade(url) {
-      document.body.classList.add("fadeout");
-      setTimeout(() => {
-        window.location.href = url;
-      }, 700);
-    }
-
     document.getElementById("btnBack").addEventListener("click", () => {
-      navigateWithFade("ThisIsForYou.html");
+      window.fadeTo("ThisIsForYou.html");
     });
 
     document.getElementById("btnNext").addEventListener("click", () => {
-      navigateWithFade("NoExcuses.html");
+      window.fadeTo("NoExcuses.html");
     });

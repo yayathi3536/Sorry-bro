@@ -8,7 +8,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; padding: 28px 18px 100px; display: grid; place-items: center; background: linear-gradient(145deg,#fff9fa,#f9e4eb); color: #35272d; font-family: Montserrat,sans-serif; transition: opacity .45s ease; }
+    body { margin: 0; min-height: 100vh; padding: 28px 18px 100px; display: grid; place-items: center; background: linear-gradient(145deg,#fff9fa,#f9e4eb); color: #35272d; font-family: Montserrat,sans-serif; transition: opacity .4s ease; }
     body.fadeout { opacity: 0; }
     main { width: min(720px,100%); padding: clamp(28px,7vw,64px); border: 1px solid #efd5de; border-radius: 30px; background: rgba(255,255,255,.9); box-shadow: 0 18px 55px #75485a16; }
     .eyebrow { margin: 0 0 12px; text-align: center; color: #a34e68; font-size: .78rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
@@ -42,9 +42,8 @@
     <button type="button" class="next" id="nextBtn">Continue →</button>
   </nav>
   <script>
-    const go = (url) => { document.body.classList.add('fadeout'); setTimeout(() => { window.location.href = url; }, 450); };
-    document.getElementById('backBtn').addEventListener('click', () => go('SpecialCard.html'));
-    document.getElementById('nextBtn').addEventListener('click', () => go('ThankYouCard.html'));
+    document.getElementById('backBtn')?.addEventListener('click', () => fadeTo('SpecialCard.html'));
+    document.getElementById('nextBtn')?.addEventListener('click', () => fadeTo('ThankYouCard.html'));
   </script>
   <script src="JavaScript/page.js"></script>
 </body>

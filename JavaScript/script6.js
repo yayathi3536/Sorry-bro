@@ -1,7 +1,3 @@
-const backBtn = document.getElementById("backBtn");
-    backBtn?.addEventListener("click", () => {
-      document.body.classList.add("fadeout");
-      setTimeout(() => {
-        window.location.href = "NoExcuses.html";
-      }, 700);
-    });
+document.getElementById("backBtn")?.addEventListener("click", () => {
+  window.fadeTo("NoExcuses.html");
+});

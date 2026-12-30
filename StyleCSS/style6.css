@@ -4,7 +4,7 @@ body {
   min-height: 100vh;
   font-family: "Montserrat", sans-serif;
   color: #2c2c2c;
-  transition: opacity 0.7s ease;
+  transition: opacity .4s ease;
   opacity: 1;
 }
 body.fadeout { opacity: 0; }

@@ -5,7 +5,7 @@ body {
       min-height: 100vh;
       width: 100%;
       overflow-x: hidden;
-      transition: opacity 0.7s ease;
+      transition: opacity .4s ease;
       opacity: 1;
     }
     body.fadeout {

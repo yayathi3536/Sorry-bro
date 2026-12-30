@@ -6,12 +6,8 @@
           btn.textContent = 'Sending love... ❤️';
           setTimeout(() => {
             btn.textContent = 'Next →';
-            btn.dataset.clicked = '';
-            // Fade out for smooth transition
-            document.body.classList.add('fadeout');
-            setTimeout(() => {
-              window.location.href = 'FillHeart.html';
-            }, 700); // Wait for fade out
+            delete btn.dataset.clicked;
+            window.fadeTo('FillHeart.html');
           }, 1400);
         }
       });
