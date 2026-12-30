@@ -1,5 +1,5 @@
 const backBtn = document.getElementById("backBtn");
-    backBtn.addEventListener("click", () => {
+    backBtn?.addEventListener("click", () => {
       document.body.classList.add("fadeout");
       setTimeout(() => {
         window.location.href = "NoExcuses.html";
