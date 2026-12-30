@@ -128,10 +128,7 @@
     <button type="button" class="next" id="nextBtn">Continue →</button>
   </nav>
   <script>
-    const go = (url) => {
-      document.body.classList.add('fadeout');
-      window.setTimeout(() => { window.location.href = url; }, 400);
-    };
+    const go = (url) => window.fadeTo(url);
     document.getElementById('backBtn').addEventListener('click', () => go('NextChapter.html'));
     document.getElementById('nextBtn').addEventListener('click', () => go('NextChapter.html'));
   </script>
