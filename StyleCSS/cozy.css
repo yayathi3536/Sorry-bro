@@ -38,3 +38,15 @@ body.cozy-romantic>*,body.cozy-soft>*,body.cozy-calm>*,body.cozy-dark>*{position
 body.cozy-romantic>nav,body.cozy-soft>nav,body.cozy-calm>nav,body.cozy-dark>nav{z-index:30}
 @media(prefers-reduced-motion:reduce){body.cozy-romantic,body.cozy-soft,body.cozy-calm,body.cozy-dark{background-attachment:scroll}}
 
+
+
+/* Small lipstick kiss imprints on every page. */
+body.cozy-romantic::after,body.cozy-soft::after,body.cozy-calm::after,body.cozy-dark::after{
+  content:"";position:fixed;right:clamp(14px,4vw,54px);top:clamp(82px,13vh,138px);
+  width:clamp(46px,6vw,68px);height:clamp(46px,6vw,68px);
+  z-index:0;pointer-events:none;opacity:.20;transform:rotate(17deg);
+  background-repeat:no-repeat;background-position:center;background-size:contain;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23c34f70' d='M50 46C39 32 18 23 13 37C7 54 31 69 50 83C69 69 93 54 87 37C82 23 61 32 50 46Z'/%3E%3Cpath fill='%23fff1f4' opacity='.68' d='M50 47C42 39 28 33 23 40C18 48 35 61 50 71C65 61 82 48 77 40C72 33 58 39 50 47Z'/%3E%3Cpath fill='%23c34f70' d='M50 47C43 38 31 34 26 40C22 46 36 57 50 66C64 57 78 46 74 40C69 34 57 38 50 47Z'/%3E%3C/svg%3E");
+}
+body.cozy-romantic::after{opacity:.23}
+body.cozy-dark::after{opacity:.16;filter:saturate(.8)}
