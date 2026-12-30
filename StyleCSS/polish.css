@@ -11,7 +11,7 @@ p{text-wrap:pretty}
 @keyframes settle{from{opacity:0;translate:0 12px}}
 body.fadeout{opacity:0}
 body:has(#heartGrid) nav{display:flex;justify-content:center;gap:14px;margin-top:22px}
-body:has(#heartGrid) .nav-btn,.back-btn,body:has(.chapter-links) .back{position:static!important;transform:none;min-height:46px}
+body:has(#heartGrid) .nav-btn,body:has(.chapter-links) .back{position:static!important;transform:none;min-height:46px}
 body:has(#heartGrid) .nav-btn:hover,.back-btn:hover,.back:hover{transform:translateY(-2px)}
 body:has(.thank-card) .center-card-wrap{padding-bottom:36px}
 body:has(.chapter-links){display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;padding-bottom:32px}
